@@ -132,6 +132,7 @@ l'y ajouter ensuite.
 | Partage de comptes (abonnement, like, activité en commentaire, repartage en story) | Carrousel série Services (communauté) | `carrousel-partage-comptes.html` |
 | Collaboration avec Nayas Visuals (stratégie et création, chacun son expertise) | Carrousel série Services (annonce) | `carrousel-collaboration-nayas-visuals.html` |
 | Le premier échange est toujours gratuit (15 minutes, sans engagement) | Post photo 4:5 et story 9:16 | `post-premier-echange.html` (`?f=story`) |
+| Ce qui change au 1er janvier 2027 (franchise TVA, déduction pour entrepreneurs, versements anticipés, voiture zéro émission) et vœux de fin d'année | Carrousel série Services (pédagogique) | `carrousel-edu-fiscalite-2027.html` |
 
 ## 9. Cohérence de série
 
